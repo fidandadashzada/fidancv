@@ -124,7 +124,8 @@ const projects = [
   { title: "Switch",    text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://switch-azure.vercel.app/" },
   { title: "Fitness2",  text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://fitness2-zeta.vercel.app/" },
   { title: "Feane", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://feane-lilac.vercel.app/" },
-  { title: "Medical", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://medical-self-pi.vercel.app/" }
+  { title: "Medical", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://medical-self-pi.vercel.app/" },
+  { title: "Romyk", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://romyk-lake.vercel.app/" }
 ];
 
 
