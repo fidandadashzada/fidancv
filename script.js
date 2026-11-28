@@ -122,8 +122,8 @@ const projects = [
   { title: "Polo360",   text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://polo360-coral-six.vercel.app/" },
   { title: "Fitness",   text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://fitness-one-steel.vercel.app/" },
   { title: "Switch",    text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://switch-azure.vercel.app/" },
-  { title: "Fitness2",  text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://fitness2-zeta.vercel.app/" }
-  { title: "Feane", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://feane-lilac.vercel.app/" }
+  { title: "Fitness2",  text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://fitness2-zeta.vercel.app/" },
+  { title: "Feane", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://feane-lilac.vercel.app/" },
   { title: "Medical", text: { az: builtAz, en: builtEn }, tags: "HTML · CSS", link: "https://medical-self-pi.vercel.app/" }
 ];
 
