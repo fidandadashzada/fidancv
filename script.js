@@ -132,7 +132,7 @@ const projects = [
 const root = document.documentElement;
 
 function save(key, value) {
-  try { localStorage.setItem(key, value); } catch (e) { /* icazə yoxdursa keç */ }
+  try { localStorage.setItem(key, value); } catch (e) { }
 }
 function load(key) {
   try { return localStorage.getItem(key); } catch (e) { return null; }
